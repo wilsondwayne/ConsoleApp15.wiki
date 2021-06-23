@@ -52,7 +52,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 05 | Miles to Metres | miles = 3.0 | 4,828.03 | 4,828.03 | correct|
 | 06 | Miles to Metres | miles = 7.0 | 11,265.41 | 11,265.38 |incorrect |
 | 07 | Metres to Miles | metres = 24.0 | 38,624.26 |38,624.15999...  |incorrect|
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
+| 08 | Miles to Metres | metres = 5 | 8,046.72 | 8,046.72  |correct |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
