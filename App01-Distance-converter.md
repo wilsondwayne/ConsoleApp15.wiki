@@ -53,10 +53,10 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 06 | Miles to Metres | miles = 7.0 | 11,265.41 | 11,265.38 |incorrect |
 | 07 | Metres to Miles | metres = 24.0 | 38,624.26 |38,624.15999...  |incorrect|
 | 08 | Miles to Metres | metres = 5 | 8,046.72 | 8,046.72  |correct |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 09 | Metres to Feet | metres = 6.0 | 19.69 | 19.68 |incorrect|
+| 10 | Metres to Feet | metres = 1.0 | 3.28 | 3.28 |correct  |
+| 11 | Feet to Metres | feet = 10.5 | 3.2| 3.2 |correct   |
+| 12 | Feet to Metres | feet = 15 | 4.57 |4.57  |correct    |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
