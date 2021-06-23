@@ -45,7 +45,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
+| 01 | Miles to Feet | miles = 6.0 | 31,680 | 31,680| correct |
 | 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
 | 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
 | 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
